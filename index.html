@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Callbacks & Promises</title>
+</head>
+
+<body>
+
+    JavaScript Callbacks & Promises
+
+
+    <script>
+        let prom1 = new Promise((resolve, reject) => {
+            let a = prompt('enter the name');
+            if (a === "SHAYAN") {
+                setTimeout(() => {
+                    console.log('yes correct name');
+                    resolve('SHAYAN')
+
+
+                }, 2000);
+            }
+            else {
+                reject('no small digits letters enter')
+
+            }
+        })
+        prom1.then((name) => {
+            console.log(name);
+
+
+        }).catch((err) => {
+            console.log(err);
+
+        })
+
+    </script>
+</body>
+
+</html>
